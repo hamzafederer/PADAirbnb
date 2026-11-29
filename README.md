@@ -10,7 +10,8 @@ Comprendre comment les prix et la disponibilité des annonces Airbnb varient sel
 
 - **Sprint 1** : cadrage, audit de qualité, nettoyage (fichier socle), questions analytiques.
 - **Sprint 2** : Q1 (prix médian par arrondissement et type de logement) et Q2 (top 10 des quartiers).
-- **Sprints 3 et 4** : Q3 à Q5, tableau de bord, rapport final.
+- **Sprint 3** : Q3 (type de logement ou arrondissement), Q4 (disponibilité annuelle), Q5 (prix et disponibilité) et Q6 facultative (profils d'annonces par ACP et clustering).
+- **Sprint 4** : tableau de bord, rapport et présentation finale.
 
 ## Structure
 
